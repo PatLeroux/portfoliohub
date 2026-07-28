@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+plotly
+pandas
+sqlalchemy
+python-dotenv
+snaptrade-python-sdk
+openai
+httpx
+pytest
